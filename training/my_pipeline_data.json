@@ -1,0 +1,87 @@
+{
+  "name": "Q1 2026 Pipeline",
+  "deals": [
+    {
+      "client": "Meridian Health Systems",
+      "value": 1200000,
+      "stage": "Verbal",
+      "probability": 0.7,
+      "champion": "Sarah Chen, VP Operations",
+      "competitor": "Vendorly",
+      "notes": "Champion is strong but CFO is skeptical on budget",
+      "created_date": "2026-02-09",
+      "activities": [
+        "[2026-02-09 13:25] Follow-up call with CFO scheduled for Thursday",
+        "[2026-02-09 13:25] Sent updated ROI analysis to champion",
+        "Advanced to Verbal"
+      ]
+    },
+    {
+      "client": "Atlas Financial Group",
+      "value": 800000,
+      "stage": "Proposal",
+      "probability": 0.55,
+      "champion": "James Wright, Director of Tech",
+      "competitor": null,
+      "notes": "Need to address security concerns in next meeting",
+      "created_date": "2026-02-09",
+      "activities": []
+    },
+    {
+      "client": "Pinnacle Manufacturing",
+      "value": 450000,
+      "stage": "Discovery",
+      "probability": 0.2,
+      "champion": null,
+      "competitor": "Legacy Systems Inc",
+      "notes": "Early stage, exploring if there's a real need here",
+      "created_date": "2026-02-09",
+      "activities": []
+    },
+    {
+      "client": "Vertex Biotech",
+      "value": 2000000,
+      "stage": "Qualification",
+      "probability": 0.25,
+      "champion": "Dr. Lisa Park, Chief Science Officer",
+      "competitor": "BioTech Solutions",
+      "notes": "Massive opportunity but complex procurement process",
+      "created_date": "2026-02-09",
+      "activities": []
+    },
+    {
+      "client": "Coastal Logistics",
+      "value": 350000,
+      "stage": "Verbal",
+      "probability": 0.9,
+      "champion": "Mike Torres, COO",
+      "competitor": null,
+      "notes": "Verbal yes, awaiting legal review of contract",
+      "created_date": "2026-02-09",
+      "activities": []
+    },
+    {
+      "client": "Summit Education",
+      "value": 150000,
+      "stage": "Closed Won",
+      "probability": 1.0,
+      "champion": "Amy Rodriguez, Head of IT",
+      "competitor": null,
+      "notes": "Signed last week. Smooth close.",
+      "created_date": "2026-02-09",
+      "activities": []
+    },
+    {
+      "client": "Northwind Analytics",
+      "value": 600000,
+      "stage": "Closed Lost",
+      "probability": 0.0,
+      "champion": null,
+      "competitor": "DataVault",
+      "notes": "Lost on price. They went 20% below our floor.",
+      "created_date": "2026-02-09",
+      "activities": []
+    }
+  ],
+  "saved_at": "2026-02-09 13:25:48"
+}
