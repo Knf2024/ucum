@@ -4,13 +4,14 @@
 	       xmlns:saxon="http://saxon.sf.net/"
 	       xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
 	       xmlns:f="f"
-	       exclude-result-prefixes="f saxon xsl">
+	       xmlns:e="http://unitsofmeasure.org/ucum-essence"
+	       exclude-result-prefixes="e f saxon xsl">
 
    <xsl:variable name="ucum-essence" select="document('ucum-essence.xml')"/>
-   <xsl:variable name="prefix" select="$ucum-essence/*/prefix"/>
-   <xsl:variable name="metric-unit" select="$ucum-essence/*/base-unit|$ucum-essence/*/unit[@isMetric='yes']"/>
-   <xsl:variable name="non-metric-unit" select="$ucum-essence/*/unit[not(@isMetric='yes')]"/>
-   <xsl:variable name="prefix-regex" select="string-join($ucum-essence/*/prefix/@Code,'|')"/>
+   <xsl:variable name="prefix" select="$ucum-essence/*/e:prefix"/>
+   <xsl:variable name="metric-unit" select="$ucum-essence/*/e:base-unit|$ucum-essence/*/e:unit[@isMetric='yes']"/>
+   <xsl:variable name="non-metric-unit" select="$ucum-essence/*/e:unit[not(@isMetric='yes')]"/>
+   <xsl:variable name="prefix-regex" select="string-join($ucum-essence/*/e:prefix/@Code,'|')"/>
    <xsl:variable name="metric-regex" select="replace(string-join($metric-unit/@Code,'|'),'([\[\]\*\^])','\\$1')"/>
    <xsl:variable name="non-metric-regex" select="replace(string-join($non-metric-unit/@Code,'|'),'([\[\]\*\^])','\\$1')"/>
 
@@ -42,8 +43,8 @@
       <xsl:param name="code"/>
       <xsl:analyze-string select="$code" regex="^({$prefix-regex})?({$metric-regex})([0-9]*)$">
 	 <xsl:matching-substring>
-	    <span class="unit-prefix"><xsl:sequence select="($prefix[@Code=regex-group(1)]/printSymbol/node(), regex-group(1))[1]"/></span>
-	    <xsl:variable name="printSymbol" select="$metric-unit[@Code=regex-group(2)]/printSymbol/node()"/>
+	    <span class="unit-prefix"><xsl:sequence select="($prefix[@Code=regex-group(1)]/e:printSymbol/node(), regex-group(1))[1]"/></span>
+	    <xsl:variable name="printSymbol" select="$metric-unit[@Code=regex-group(2)]/e:printSymbol/node()"/>
 	    <span class="unit-atom"><xsl:sequence select="if($printSymbol) then $printSymbol else f:formatAtom(regex-group(2))"/></span>
 	    <xsl:if test="regex-group(3)">
 	       <sup><xsl:sequence select="regex-group(3)"/></sup>
@@ -59,7 +60,7 @@
       <xsl:param name="code"/>
       <xsl:analyze-string select="$code" regex="^({$non-metric-regex})([0-9]*)$">
 	 <xsl:matching-substring>
-	    <xsl:variable name="printSymbol" select="$non-metric-unit[@Code=regex-group(1)]/printSymbol/node()"/>
+	    <xsl:variable name="printSymbol" select="$non-metric-unit[@Code=regex-group(1)]/e:printSymbol/node()"/>
 	    <span class="unit-atom"><xsl:sequence select="if($printSymbol) then $printSymbol else f:formatAtom(regex-group(1))"/></span>
 	    <xsl:if test="regex-group(2)">
 	       <sup><xsl:sequence select="regex-group(2)"/></sup>

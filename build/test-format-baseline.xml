@@ -1,0 +1,841 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<test-results>
+   <meta>
+      <prefix-regex>Y|Z|E|P|T|G|M|k|h|da|d|c|m|u|n|p|f|a|z|y|Ki|Mi|Gi|Ti</prefix-regex>
+      <metric-regex>m|s|g|rad|K|C|cd|mol|sr|Hz|N|Pa|J|W|A|V|F|Ohm|S|Wb|Cel|T|H|lm|lx|Bq|Gy|Sv|l|L|ar|t|bar|u|eV|pc|\[c\]|\[h\]|\[k\]|\[eps_0\]|\[mu_0\]|\[e\]|\[m_e\]|\[m_p\]|\[G\]|\[g\]|\[ly\]|gf|Ky|Gal|dyn|erg|P|Bi|St|Mx|G|Oe|Gb|sb|Lmb|ph|Ci|R|RAD|REM|cal_\[15\]|cal_\[20\]|cal_m|cal_IT|cal_th|cal|tex|m\[H2O\]|m\[Hg\]|eq|osm|g%|kat|U|\[iU\]|\[IU\]|Np|B|B\[SPL\]|B\[V\]|B\[mV\]|B\[uV\]|B\[10.nV\]|B\[W\]|B\[kW\]|st|mho|bit|By|Bd</metric-regex>
+      <non-metric-regex>10\*|10\^|\[pi\]|%|\[ppth\]|\[ppm\]|\[ppb\]|\[pptr\]|gon|deg|'|''|min|h|d|a_t|a_j|a_g|a|wk|mo_s|mo_j|mo_g|mo|AU|atm|\[lbf_av\]|\[in_i\]|\[ft_i\]|\[yd_i\]|\[mi_i\]|\[fth_i\]|\[nmi_i\]|\[kn_i\]|\[sin_i\]|\[sft_i\]|\[syd_i\]|\[cin_i\]|\[cft_i\]|\[cyd_i\]|\[bf_i\]|\[cr_i\]|\[mil_i\]|\[cml_i\]|\[hd_i\]|\[ft_us\]|\[yd_us\]|\[in_us\]|\[rd_us\]|\[ch_us\]|\[lk_us\]|\[rch_us\]|\[rlk_us\]|\[fth_us\]|\[fur_us\]|\[mi_us\]|\[acr_us\]|\[srd_us\]|\[smi_us\]|\[sct\]|\[twp\]|\[mil_us\]|\[in_br\]|\[ft_br\]|\[rd_br\]|\[ch_br\]|\[lk_br\]|\[fth_br\]|\[pc_br\]|\[yd_br\]|\[mi_br\]|\[nmi_br\]|\[kn_br\]|\[acr_br\]|\[gal_us\]|\[bbl_us\]|\[qt_us\]|\[pt_us\]|\[gil_us\]|\[foz_us\]|\[fdr_us\]|\[min_us\]|\[crd_us\]|\[bu_us\]|\[gal_wi\]|\[pk_us\]|\[dqt_us\]|\[dpt_us\]|\[tbs_us\]|\[tsp_us\]|\[cup_us\]|\[foz_m\]|\[cup_m\]|\[tsp_m\]|\[tbs_m\]|\[gal_br\]|\[pk_br\]|\[bu_br\]|\[qt_br\]|\[pt_br\]|\[gil_br\]|\[foz_br\]|\[fdr_br\]|\[min_br\]|\[gr\]|\[lb_av\]|\[oz_av\]|\[dr_av\]|\[scwt_av\]|\[lcwt_av\]|\[ston_av\]|\[lton_av\]|\[stone_av\]|\[pwt_tr\]|\[oz_tr\]|\[lb_tr\]|\[sc_ap\]|\[dr_ap\]|\[oz_ap\]|\[lb_ap\]|\[oz_m\]|\[lne\]|\[pnt\]|\[pca\]|\[pnt_pr\]|\[pca_pr\]|\[pied\]|\[pouce\]|\[ligne\]|\[didot\]|\[cicero\]|\[degF\]|\[degR\]|\[degRe\]|\[Cal\]|\[Btu_39\]|\[Btu_59\]|\[Btu_60\]|\[Btu_m\]|\[Btu_IT\]|\[Btu_th\]|\[Btu\]|\[HP\]|\[den\]|\[in_i'H2O\]|\[in_i'Hg\]|\[PRU\]|\[wood'U\]|\[diop\]|\[p'diop\]|%\[slope\]|\[mesh_i\]|\[Ch\]|\[drp\]|\[hnsf'U\]|\[MET\]|\[hp'_X\]|\[hp'_C\]|\[hp'_M\]|\[hp'_Q\]|\[hp_X\]|\[hp_C\]|\[hp_M\]|\[hp_Q\]|\[kp_X\]|\[kp_C\]|\[kp_M\]|\[kp_Q\]|\[pH\]|\[S\]|\[HPF\]|\[LPF\]|\[arb'U\]|\[USP'U\]|\[GPL'U\]|\[MPL'U\]|\[APL'U\]|\[beth'U\]|\[anti'Xa'U\]|\[todd'U\]|\[dye'U\]|\[smgy'U\]|\[bdsk'U\]|\[ka'U\]|\[knk'U\]|\[mclg'U\]|\[tb'U\]|\[CCID_50\]|\[TCID_50\]|\[EID_50\]|\[PFU\]|\[FFU\]|\[CFU\]|\[IR\]|\[BAU\]|\[AU\]|\[Amb'a'1'U\]|\[PNU\]|\[Lf\]|\[D'ag'U\]|\[FEU\]|\[ELU\]|\[EU\]|Ao|b|att|\[psi\]|circ|sph|\[car_m\]|\[car_Au\]|\[smoot\]|\[m/s2/Hz\^(1/2)\]|\[NTU\]|\[FNU\]|bit_s</non-metric-regex>
+   </meta>
+   <result unit="cm">
+      <formatted>
+         <span class="unit-prefix">c</span>
+         <span class="unit-atom">m</span>
+      </formatted>
+   </result>
+   <result unit="cd">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">cd</span>
+      </formatted>
+   </result>
+   <result unit="ug">
+      <formatted>
+         <span class="unit-prefix">μ</span>
+         <span class="unit-atom">g</span>
+      </formatted>
+   </result>
+   <result unit="mmol/g{RBC}">
+      <formatted>
+         <span class="unit-prefix">m</span>
+         <span class="unit-atom">mol</span>
+         <span class="unit-operator">/</span>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">g</span>
+         <span class="unit-annotation">RBC</span>
+      </formatted>
+   </result>
+   <result unit="[lb_av]">
+      <formatted>
+         <span class="unit-atom">lb</span>
+      </formatted>
+   </result>
+   <result unit="[in_us]">
+      <formatted>
+         <span class="unit-atom">
+            <span class="unit-bracket">
+               <span class="unit-remainder">in</span>
+               <sub>us</sub>
+            </span>
+         </span>
+      </formatted>
+   </result>
+   <result unit="ug/mm2">
+      <formatted>
+         <span class="unit-prefix">μ</span>
+         <span class="unit-atom">g</span>
+         <span class="unit-operator">/</span>
+         <span class="unit-prefix">m</span>
+         <span class="unit-atom">m</span>
+         <sup>2</sup>
+      </formatted>
+   </result>
+   <result unit="g/kg/(24.h)">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">g</span>
+         <span class="unit-operator">/</span>
+         <span class="unit-prefix">k</span>
+         <span class="unit-atom">g</span>
+         <span class="unit-operator">/</span>
+         <span class="unit-operator">(</span>
+         <span class="unit-remainder">24</span>
+         <span class="unit-operator"> </span>
+         <span class="unit-atom">h</span>
+         <span class="unit-operator">)</span>
+      </formatted>
+   </result>
+   <result unit="mg/dL">
+      <formatted>
+         <span class="unit-prefix">m</span>
+         <span class="unit-atom">g</span>
+         <span class="unit-operator">/</span>
+         <span class="unit-prefix">d</span>
+         <span class="unit-atom">L</span>
+      </formatted>
+   </result>
+   <result unit="mg/cm3">
+      <formatted>
+         <span class="unit-prefix">m</span>
+         <span class="unit-atom">g</span>
+         <span class="unit-operator">/</span>
+         <span class="unit-prefix">c</span>
+         <span class="unit-atom">m</span>
+         <sup>3</sup>
+      </formatted>
+   </result>
+   <result unit="10^6/uL">
+      <formatted>
+         <span class="unit-atom">10</span>
+         <span class="unit-operator">/</span>
+         <span class="unit-prefix">μ</span>
+         <span class="unit-atom">L</span>
+      </formatted>
+   </result>
+   <result unit="10*6/cm3">
+      <formatted>
+         <span class="unit-atom">10</span>
+         <span class="unit-operator">/</span>
+         <span class="unit-prefix">c</span>
+         <span class="unit-atom">m</span>
+         <sup>3</sup>
+      </formatted>
+   </result>
+   <result unit="[in_i]">
+      <formatted>
+         <span class="unit-atom">in</span>
+      </formatted>
+   </result>
+   <result unit="k[iU]/L">
+      <formatted>
+         <span class="unit-prefix">k</span>
+         <span class="unit-atom">IU</span>
+         <span class="unit-operator">/</span>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">L</span>
+      </formatted>
+   </result>
+   <result unit="1000/mm3">
+      <formatted>
+         <span class="unit-remainder">1000</span>
+         <span class="unit-operator">/</span>
+         <span class="unit-prefix">m</span>
+         <span class="unit-atom">m</span>
+         <sup>3</sup>
+      </formatted>
+   </result>
+   <result unit="Ym">
+      <formatted>
+         <span class="unit-prefix">Y</span>
+         <span class="unit-atom">m</span>
+      </formatted>
+   </result>
+   <result unit="Zm">
+      <formatted>
+         <span class="unit-prefix">Z</span>
+         <span class="unit-atom">m</span>
+      </formatted>
+   </result>
+   <result unit="Em">
+      <formatted>
+         <span class="unit-prefix">E</span>
+         <span class="unit-atom">m</span>
+      </formatted>
+   </result>
+   <result unit="Pm">
+      <formatted>
+         <span class="unit-prefix">P</span>
+         <span class="unit-atom">m</span>
+      </formatted>
+   </result>
+   <result unit="Tm">
+      <formatted>
+         <span class="unit-prefix">T</span>
+         <span class="unit-atom">m</span>
+      </formatted>
+   </result>
+   <result unit="Gm">
+      <formatted>
+         <span class="unit-prefix">G</span>
+         <span class="unit-atom">m</span>
+      </formatted>
+   </result>
+   <result unit="Mm">
+      <formatted>
+         <span class="unit-prefix">M</span>
+         <span class="unit-atom">m</span>
+      </formatted>
+   </result>
+   <result unit="km">
+      <formatted>
+         <span class="unit-prefix">k</span>
+         <span class="unit-atom">m</span>
+      </formatted>
+   </result>
+   <result unit="hm">
+      <formatted>
+         <span class="unit-prefix">h</span>
+         <span class="unit-atom">m</span>
+      </formatted>
+   </result>
+   <result unit="dam">
+      <formatted>
+         <span class="unit-prefix">da</span>
+         <span class="unit-atom">m</span>
+      </formatted>
+   </result>
+   <result unit="dm">
+      <formatted>
+         <span class="unit-prefix">d</span>
+         <span class="unit-atom">m</span>
+      </formatted>
+   </result>
+   <result unit="cm">
+      <formatted>
+         <span class="unit-prefix">c</span>
+         <span class="unit-atom">m</span>
+      </formatted>
+   </result>
+   <result unit="mm">
+      <formatted>
+         <span class="unit-prefix">m</span>
+         <span class="unit-atom">m</span>
+      </formatted>
+   </result>
+   <result unit="um">
+      <formatted>
+         <span class="unit-prefix">μ</span>
+         <span class="unit-atom">m</span>
+      </formatted>
+   </result>
+   <result unit="nm">
+      <formatted>
+         <span class="unit-prefix">n</span>
+         <span class="unit-atom">m</span>
+      </formatted>
+   </result>
+   <result unit="pm">
+      <formatted>
+         <span class="unit-prefix">p</span>
+         <span class="unit-atom">m</span>
+      </formatted>
+   </result>
+   <result unit="fm">
+      <formatted>
+         <span class="unit-prefix">f</span>
+         <span class="unit-atom">m</span>
+      </formatted>
+   </result>
+   <result unit="am">
+      <formatted>
+         <span class="unit-prefix">a</span>
+         <span class="unit-atom">m</span>
+      </formatted>
+   </result>
+   <result unit="zm">
+      <formatted>
+         <span class="unit-prefix">z</span>
+         <span class="unit-atom">m</span>
+      </formatted>
+   </result>
+   <result unit="ym">
+      <formatted>
+         <span class="unit-prefix">y</span>
+         <span class="unit-atom">m</span>
+      </formatted>
+   </result>
+   <result unit="kg">
+      <formatted>
+         <span class="unit-prefix">k</span>
+         <span class="unit-atom">g</span>
+      </formatted>
+   </result>
+   <result unit="mg">
+      <formatted>
+         <span class="unit-prefix">m</span>
+         <span class="unit-atom">g</span>
+      </formatted>
+   </result>
+   <result unit="ug">
+      <formatted>
+         <span class="unit-prefix">μ</span>
+         <span class="unit-atom">g</span>
+      </formatted>
+   </result>
+   <result unit="ng">
+      <formatted>
+         <span class="unit-prefix">n</span>
+         <span class="unit-atom">g</span>
+      </formatted>
+   </result>
+   <result unit="pg">
+      <formatted>
+         <span class="unit-prefix">p</span>
+         <span class="unit-atom">g</span>
+      </formatted>
+   </result>
+   <result unit="mL">
+      <formatted>
+         <span class="unit-prefix">m</span>
+         <span class="unit-atom">L</span>
+      </formatted>
+   </result>
+   <result unit="uL">
+      <formatted>
+         <span class="unit-prefix">μ</span>
+         <span class="unit-atom">L</span>
+      </formatted>
+   </result>
+   <result unit="dL">
+      <formatted>
+         <span class="unit-prefix">d</span>
+         <span class="unit-atom">L</span>
+      </formatted>
+   </result>
+   <result unit="mmol">
+      <formatted>
+         <span class="unit-prefix">m</span>
+         <span class="unit-atom">mol</span>
+      </formatted>
+   </result>
+   <result unit="umol">
+      <formatted>
+         <span class="unit-prefix">μ</span>
+         <span class="unit-atom">mol</span>
+      </formatted>
+   </result>
+   <result unit="nmol">
+      <formatted>
+         <span class="unit-prefix">n</span>
+         <span class="unit-atom">mol</span>
+      </formatted>
+   </result>
+   <result unit="pmol">
+      <formatted>
+         <span class="unit-prefix">p</span>
+         <span class="unit-atom">mol</span>
+      </formatted>
+   </result>
+   <result unit="m2">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">m</span>
+         <sup>2</sup>
+      </formatted>
+   </result>
+   <result unit="m3">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">m</span>
+         <sup>3</sup>
+      </formatted>
+   </result>
+   <result unit="cm2">
+      <formatted>
+         <span class="unit-prefix">c</span>
+         <span class="unit-atom">m</span>
+         <sup>2</sup>
+      </formatted>
+   </result>
+   <result unit="cm3">
+      <formatted>
+         <span class="unit-prefix">c</span>
+         <span class="unit-atom">m</span>
+         <sup>3</sup>
+      </formatted>
+   </result>
+   <result unit="km2">
+      <formatted>
+         <span class="unit-prefix">k</span>
+         <span class="unit-atom">m</span>
+         <sup>2</sup>
+      </formatted>
+   </result>
+   <result unit="mm2">
+      <formatted>
+         <span class="unit-prefix">m</span>
+         <span class="unit-atom">m</span>
+         <sup>2</sup>
+      </formatted>
+   </result>
+   <result unit="mm3">
+      <formatted>
+         <span class="unit-prefix">m</span>
+         <span class="unit-atom">m</span>
+         <sup>3</sup>
+      </formatted>
+   </result>
+   <result unit="m/s">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">m</span>
+         <span class="unit-operator">/</span>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">s</span>
+      </formatted>
+   </result>
+   <result unit="m/s2">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">m</span>
+         <span class="unit-operator">/</span>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">s</span>
+         <sup>2</sup>
+      </formatted>
+   </result>
+   <result unit="kg/m2">
+      <formatted>
+         <span class="unit-prefix">k</span>
+         <span class="unit-atom">g</span>
+         <span class="unit-operator">/</span>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">m</span>
+         <sup>2</sup>
+      </formatted>
+   </result>
+   <result unit="mol/L">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">mol</span>
+         <span class="unit-operator">/</span>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">L</span>
+      </formatted>
+   </result>
+   <result unit="mmol/L">
+      <formatted>
+         <span class="unit-prefix">m</span>
+         <span class="unit-atom">mol</span>
+         <span class="unit-operator">/</span>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">L</span>
+      </formatted>
+   </result>
+   <result unit="mg/dL">
+      <formatted>
+         <span class="unit-prefix">m</span>
+         <span class="unit-atom">g</span>
+         <span class="unit-operator">/</span>
+         <span class="unit-prefix">d</span>
+         <span class="unit-atom">L</span>
+      </formatted>
+   </result>
+   <result unit="nmol/mL">
+      <formatted>
+         <span class="unit-prefix">n</span>
+         <span class="unit-atom">mol</span>
+         <span class="unit-operator">/</span>
+         <span class="unit-prefix">m</span>
+         <span class="unit-atom">L</span>
+      </formatted>
+   </result>
+   <result unit="g/kg">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">g</span>
+         <span class="unit-operator">/</span>
+         <span class="unit-prefix">k</span>
+         <span class="unit-atom">g</span>
+      </formatted>
+   </result>
+   <result unit="kg.m/s2">
+      <formatted>
+         <span class="unit-prefix">k</span>
+         <span class="unit-atom">g</span>
+         <span class="unit-operator"> </span>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">m</span>
+         <span class="unit-operator">/</span>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">s</span>
+         <sup>2</sup>
+      </formatted>
+   </result>
+   <result unit="kg.m2/s2">
+      <formatted>
+         <span class="unit-prefix">k</span>
+         <span class="unit-atom">g</span>
+         <span class="unit-operator"> </span>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">m</span>
+         <sup>2</sup>
+         <span class="unit-operator">/</span>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">s</span>
+         <sup>2</sup>
+      </formatted>
+   </result>
+   <result unit="N.s/m2">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">N</span>
+         <span class="unit-operator"> </span>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">s</span>
+         <span class="unit-operator">/</span>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">m</span>
+         <sup>2</sup>
+      </formatted>
+   </result>
+   <result unit="mol/(L.s)">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">mol</span>
+         <span class="unit-operator">/</span>
+         <span class="unit-operator">(</span>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">L</span>
+         <span class="unit-operator"> </span>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">s</span>
+         <span class="unit-operator">)</span>
+      </formatted>
+   </result>
+   <result unit="g/(mol.L)">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">g</span>
+         <span class="unit-operator">/</span>
+         <span class="unit-operator">(</span>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">mol</span>
+         <span class="unit-operator"> </span>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">L</span>
+         <span class="unit-operator">)</span>
+      </formatted>
+   </result>
+   <result unit="m">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">m</span>
+      </formatted>
+   </result>
+   <result unit="s">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">s</span>
+      </formatted>
+   </result>
+   <result unit="g">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">g</span>
+      </formatted>
+   </result>
+   <result unit="K">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">K</span>
+      </formatted>
+   </result>
+   <result unit="C">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">C</span>
+      </formatted>
+   </result>
+   <result unit="cd">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">cd</span>
+      </formatted>
+   </result>
+   <result unit="rad">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">rad</span>
+      </formatted>
+   </result>
+   <result unit="Hz">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">Hz</span>
+      </formatted>
+   </result>
+   <result unit="N">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">N</span>
+      </formatted>
+   </result>
+   <result unit="Pa">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">Pa</span>
+      </formatted>
+   </result>
+   <result unit="J">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">J</span>
+      </formatted>
+   </result>
+   <result unit="W">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">W</span>
+      </formatted>
+   </result>
+   <result unit="mol">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">mol</span>
+      </formatted>
+   </result>
+   <result unit="sr">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">sr</span>
+      </formatted>
+   </result>
+   <result unit="Bq">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">Bq</span>
+      </formatted>
+   </result>
+   <result unit="Gy">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">Gy</span>
+      </formatted>
+   </result>
+   <result unit="Sv">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">Sv</span>
+      </formatted>
+   </result>
+   <result unit="lm">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">lm</span>
+      </formatted>
+   </result>
+   <result unit="lx">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">lx</span>
+      </formatted>
+   </result>
+   <result unit="Wb">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">Wb</span>
+      </formatted>
+   </result>
+   <result unit="T">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">T</span>
+      </formatted>
+   </result>
+   <result unit="H">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">H</span>
+      </formatted>
+   </result>
+   <result unit="Cel">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">°C</span>
+      </formatted>
+   </result>
+   <result unit="[degF]">
+      <formatted>
+         <span class="unit-atom">°F</span>
+      </formatted>
+   </result>
+   <result unit="[degRe]">
+      <formatted>
+         <span class="unit-atom">°Ré</span>
+      </formatted>
+   </result>
+   <result unit="g{wet_wt}">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">g</span>
+         <span class="unit-annotation">wet_wt</span>
+      </formatted>
+   </result>
+   <result unit="mL{H2O}">
+      <formatted>
+         <span class="unit-prefix">m</span>
+         <span class="unit-atom">L</span>
+         <span class="unit-annotation">H2O</span>
+      </formatted>
+   </result>
+   <result unit="[IU]/mL{PEP}">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">i.U.</span>
+         <span class="unit-operator">/</span>
+         <span class="unit-prefix">m</span>
+         <span class="unit-atom">L</span>
+         <span class="unit-annotation">PEP</span>
+      </formatted>
+   </result>
+   <result unit="%">
+      <formatted>
+         <span class="unit-atom">%</span>
+      </formatted>
+   </result>
+   <result unit="[ppm]">
+      <formatted>
+         <span class="unit-atom">ppm</span>
+      </formatted>
+   </result>
+   <result unit="[ppb]">
+      <formatted>
+         <span class="unit-atom">ppb</span>
+      </formatted>
+   </result>
+   <result unit="[ppth]">
+      <formatted>
+         <span class="unit-atom">ppth</span>
+      </formatted>
+   </result>
+   <result unit="[IU]">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">i.U.</span>
+      </formatted>
+   </result>
+   <result unit="[pH]">
+      <formatted>
+         <span class="unit-atom">pH</span>
+      </formatted>
+   </result>
+   <result unit="k[IU]/L">
+      <formatted>
+         <span class="unit-prefix">k</span>
+         <span class="unit-atom">i.U.</span>
+         <span class="unit-operator">/</span>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">L</span>
+      </formatted>
+   </result>
+   <result unit="s">
+      <formatted>
+         <span class="unit-prefix"/>
+         <span class="unit-atom">s</span>
+      </formatted>
+   </result>
+   <result unit="min">
+      <formatted>
+         <span class="unit-atom">min</span>
+      </formatted>
+   </result>
+   <result unit="h">
+      <formatted>
+         <span class="unit-atom">h</span>
+      </formatted>
+   </result>
+   <result unit="d">
+      <formatted>
+         <span class="unit-atom">d</span>
+      </formatted>
+   </result>
+   <result unit="a_j">
+      <formatted>
+         <span class="unit-atom">a<sub xmlns="http://unitsofmeasure.org/ucum-essence">j</sub>
+         </span>
+      </formatted>
+   </result>
+   <result unit="a_g">
+      <formatted>
+         <span class="unit-atom">a<sub xmlns="http://unitsofmeasure.org/ucum-essence">g</sub>
+         </span>
+      </formatted>
+   </result>
+   <result unit="a_t">
+      <formatted>
+         <span class="unit-atom">a<sub xmlns="http://unitsofmeasure.org/ucum-essence">t</sub>
+         </span>
+      </formatted>
+   </result>
+   <result unit="mo_j">
+      <formatted>
+         <span class="unit-atom">mo<sub xmlns="http://unitsofmeasure.org/ucum-essence">j</sub>
+         </span>
+      </formatted>
+   </result>
+   <result unit="mo_g">
+      <formatted>
+         <span class="unit-atom">mo<sub xmlns="http://unitsofmeasure.org/ucum-essence">g</sub>
+         </span>
+      </formatted>
+   </result>
+   <result unit="mo">
+      <formatted>
+         <span class="unit-atom">mo</span>
+      </formatted>
+   </result>
+   <result unit="wk">
+      <formatted>
+         <span class="unit-atom">wk</span>
+      </formatted>
+   </result>
+   <result unit="[ft_i]">
+      <formatted>
+         <span class="unit-atom">ft</span>
+      </formatted>
+   </result>
+   <result unit="[yd_i]">
+      <formatted>
+         <span class="unit-atom">yd</span>
+      </formatted>
+   </result>
+   <result unit="[mi_i]">
+      <formatted>
+         <span class="unit-atom">mi</span>
+      </formatted>
+   </result>
+   <result unit="[lb_av]">
+      <formatted>
+         <span class="unit-atom">lb</span>
+      </formatted>
+   </result>
+   <result unit="[oz_av]">
+      <formatted>
+         <span class="unit-atom">oz</span>
+      </formatted>
+   </result>
+   <result unit="[in_us]">
+      <formatted>
+         <span class="unit-atom">
+            <span class="unit-bracket">
+               <span class="unit-remainder">in</span>
+               <sub>us</sub>
+            </span>
+         </span>
+      </formatted>
+   </result>
+   <result unit="10*">
+      <formatted>
+         <span class="unit-atom">10</span>
+      </formatted>
+   </result>
+   <result unit="10^">
+      <formatted>
+         <span class="unit-atom">10</span>
+      </formatted>
+   </result>
+   <result unit="[pi]">
+      <formatted>
+         <span class="unit-atom">π</span>
+      </formatted>
+   </result>
+</test-results>

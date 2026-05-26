@@ -1,4 +1,5 @@
 <root>
+  <!-- === original cases === -->
   <test unit="cm"/>
   <test unit="cd"/>
   <test unit="ug"/>
@@ -14,4 +15,143 @@
   <test unit="[in_i]"/>
   <test unit="k[iU]/L"/>
   <test unit="1000/mm3"/>
+
+  <!-- === all 24 metric prefixes on meter === -->
+  <test unit="Ym"/>
+  <test unit="Zm"/>
+  <test unit="Em"/>
+  <test unit="Pm"/>
+  <test unit="Tm"/>
+  <test unit="Gm"/>
+  <test unit="Mm"/>
+  <test unit="km"/>
+  <test unit="hm"/>
+  <test unit="dam"/>
+  <test unit="dm"/>
+  <test unit="cm"/>
+  <test unit="mm"/>
+  <test unit="um"/>
+  <test unit="nm"/>
+  <test unit="pm"/>
+  <test unit="fm"/>
+  <test unit="am"/>
+  <test unit="zm"/>
+  <test unit="ym"/>
+
+  <!-- === prefix on gram === -->
+  <test unit="kg"/>
+  <test unit="mg"/>
+  <test unit="ug"/>
+  <test unit="ng"/>
+  <test unit="pg"/>
+
+  <!-- === prefix on liter === -->
+  <test unit="mL"/>
+  <test unit="uL"/>
+  <test unit="dL"/>
+
+  <!-- === prefix on mol === -->
+  <test unit="mmol"/>
+  <test unit="umol"/>
+  <test unit="nmol"/>
+  <test unit="pmol"/>
+
+  <!-- === exponent forms === -->
+  <test unit="m2"/>
+  <test unit="m3"/>
+  <test unit="cm2"/>
+  <test unit="cm3"/>
+  <test unit="km2"/>
+  <test unit="mm2"/>
+  <test unit="mm3"/>
+
+  <!-- === division === -->
+  <test unit="m/s"/>
+  <test unit="m/s2"/>
+  <test unit="kg/m2"/>
+  <test unit="mol/L"/>
+  <test unit="mmol/L"/>
+  <test unit="mg/dL"/>
+  <test unit="nmol/mL"/>
+  <test unit="g/kg"/>
+
+  <!-- === compound / multi-operator === -->
+  <test unit="kg.m/s2"/>
+  <test unit="kg.m2/s2"/>
+  <test unit="N.s/m2"/>
+  <test unit="mol/(L.s)"/>
+  <test unit="g/(mol.L)"/>
+
+  <!-- === SI base units standalone === -->
+  <test unit="m"/>
+  <test unit="s"/>
+  <test unit="g"/>
+  <test unit="K"/>
+  <test unit="C"/>
+  <test unit="cd"/>
+  <test unit="rad"/>
+
+  <!-- === derived SI units === -->
+  <test unit="Hz"/>
+  <test unit="N"/>
+  <test unit="Pa"/>
+  <test unit="J"/>
+  <test unit="W"/>
+  <test unit="mol"/>
+  <test unit="sr"/>
+  <test unit="Bq"/>
+  <test unit="Gy"/>
+  <test unit="Sv"/>
+  <test unit="lm"/>
+  <test unit="lx"/>
+  <test unit="Wb"/>
+  <test unit="T"/>
+  <test unit="H"/>
+
+  <!-- === temperature units (special/offset) === -->
+  <test unit="Cel"/>
+  <test unit="[degF]"/>
+  <test unit="[degRe]"/>
+
+  <!-- === annotations === -->
+  <test unit="g{wet_wt}"/>
+  <test unit="mL{H2O}"/>
+  <test unit="[IU]/mL{PEP}"/>
+
+  <!-- === dimensionless === -->
+  <test unit="%"/>
+  <test unit="[ppm]"/>
+  <test unit="[ppb]"/>
+  <test unit="[ppth]"/>
+
+  <!-- === arbitrary units (clinical) === -->
+  <test unit="[IU]"/>
+  <test unit="[pH]"/>
+  <test unit="k[IU]/L"/>
+
+  <!-- === time variants === -->
+  <test unit="s"/>
+  <test unit="min"/>
+  <test unit="h"/>
+  <test unit="d"/>
+  <test unit="a_j"/>
+  <test unit="a_g"/>
+  <test unit="a_t"/>
+  <test unit="mo_j"/>
+  <test unit="mo_g"/>
+  <test unit="mo"/>
+  <test unit="wk"/>
+
+  <!-- === US/British customary === -->
+  <test unit="[ft_i]"/>
+  <test unit="[yd_i]"/>
+  <test unit="[mi_i]"/>
+  <test unit="[lb_av]"/>
+  <test unit="[oz_av]"/>
+  <test unit="[in_us]"/>
+
+  <!-- === number-like units === -->
+  <test unit="10*"/>
+  <test unit="10^"/>
+  <test unit="[pi]"/>
 </root>

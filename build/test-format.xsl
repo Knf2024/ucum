@@ -5,38 +5,32 @@
 	       exclude-result-prefixes="f xsl">
 
    <xsl:import href="ucum-format-function.xsl"/>
-   <xsl:output method="xml" indent="no" encoding="UTF-8"/>
-   <xsl:strip-space elements="*"/> 
+   <xsl:output method="xml" indent="yes" encoding="UTF-8"/>
+   <xsl:strip-space elements="*"/>
 
    <xsl:template match="/|@*|node()">
       <xsl:apply-templates select="@*|node()"/>
    </xsl:template>
 
    <xsl:template match="/*">
-      <html>
-	 <head>
-	    <title>example</title>
-	 </head>
-	 <body>
-	    <p><xsl:value-of select="$prefix-regex"/></p>
-	    <p><xsl:value-of select="$metric-regex"/></p>
-	    <p><xsl:value-of select="$non-metric-regex"/></p>
-	    <xsl:apply-templates select="@*|node()"/>
-	 </body>
-      </html>
+      <test-results>
+         <meta>
+            <prefix-regex><xsl:value-of select="$prefix-regex"/></prefix-regex>
+            <metric-regex><xsl:value-of select="$metric-regex"/></metric-regex>
+            <non-metric-regex><xsl:value-of select="$non-metric-regex"/></non-metric-regex>
+         </meta>
+         <xsl:apply-templates select="@*|node()"/>
+      </test-results>
    </xsl:template>
 
    <xsl:template match="/*/*">
-      <p>
-	 <xsl:apply-templates select="@*|node()"/>
-      </p>
+      <xsl:apply-templates select="@*|node()"/>
    </xsl:template>
 
    <xsl:template match="@unit">
-      <p>
-	 <code><xsl:value-of select="."/></code>
-	 =
-	 <xsl:sequence select="f:formatUnit(.)"/>
-      </p>
+      <result unit="{.}">
+         <formatted><xsl:sequence select="f:formatUnit(.)"/></formatted>
+      </result>
    </xsl:template>
+
 </xsl:transform>
