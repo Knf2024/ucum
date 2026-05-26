@@ -3,14 +3,38 @@
 
 <head>
    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
    <title>The Unified Code for Units of Measure</title>
-   <link rel="stylesheet" type="text/css" href="v3m00.css">
+   <link rel="stylesheet" type="text/css" href="assets/css/v3m00.css">
    <style type="text/css"></style>
-   <link rel="stylesheet" type="text/css" href="xml-verbatim.css">
+   <link rel="stylesheet" type="text/css" href="assets/css/xml-verbatim.css">
+   <link rel="stylesheet" type="text/css" href="assets/css/ucum-modern.css">
    <script type="text/javascript" src="xml-verbatim.js"></script>
 </head>
 
 <body>
+   <!-- reading progress bar -->
+   <div id="ucum-progress"></div>
+   <!-- back-to-top button -->
+   <a id="ucum-top-btn" href="#top" title="Back to top" aria-label="Back to top">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+         <path d="M7 11V3M7 3L3 7M7 3l4 4" stroke="white" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+   </a>
+   <script>
+   (function() {
+      var bar = document.getElementById('ucum-progress');
+      var btn = document.getElementById('ucum-top-btn');
+      document.addEventListener('scroll', function() {
+         var h = document.documentElement;
+         var pct = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
+         bar.style.width = pct + '%';
+         if (h.scrollTop > 400) { btn.classList.add('visible'); }
+         else { btn.classList.remove('visible'); }
+      });
+   })();
+   </script>
+   <a name="top"></a>
    <h1>The Unified Code for Units of Measure</h1>
    <table border="0">
       <tr>

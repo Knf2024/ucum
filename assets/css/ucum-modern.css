@@ -1,0 +1,490 @@
+/* ucum-modern.css — design-taste-frontend redesign */
+
+/* ── Custom Properties ─────────────────────────────────────────── */
+:root {
+  --bg:            #ffffff;
+  --bg-subtle:     #f8fafc;
+  --bg-code:       #f1f5f9;
+  --bg-comment:    #eff6ff;
+  --bg-example:    #fefce8;
+
+  --text:          #0f172a;
+  --text-secondary:#475569;
+  --text-muted:    #94a3b8;
+
+  --accent:        #1d4ed8;
+  --accent-mid:    #3b82f6;
+  --accent-light:  #dbeafe;
+  --accent-glow:   rgba(59,130,246,.15);
+
+  --heading:       #0f172a;
+  --section-num:   #6366f1;
+
+  --border:        #e2e8f0;
+  --border-mid:    #cbd5e1;
+
+  --table-hd:      #1e293b;
+  --table-stripe:  #f8fafc;
+  --table-hover:   #eff6ff;
+
+  --code-text:     #be185d;
+  --code-border:   #fce7f3;
+
+  --radius:        6px;
+  --radius-lg:     10px;
+
+  --shadow-sm: 0 1px 3px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04);
+  --shadow:    0 4px 16px rgba(0,0,0,.07);
+
+  --font-serif: "Charter","Bitstream Charter","Sitka Text",Cambria,Georgia,serif;
+  --font-sans:  -apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;
+  --font-mono:  "SFMono-Regular","Cascadia Code","Fira Code",Consolas,"Liberation Mono",Menlo,monospace;
+}
+
+/* ── Reading progress bar ───────────────────────────────────────── */
+#ucum-progress {
+  position: fixed;
+  top: 0; left: 0;
+  width: 0%;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent) 0%, #818cf8 100%);
+  z-index: 9999;
+  transition: width .1s linear;
+  border-radius: 0 2px 2px 0;
+}
+
+/* ── Back to top button ─────────────────────────────────────────── */
+#ucum-top-btn {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  width: 2.5rem;
+  height: 2.5rem;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.1rem;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity .2s, transform .2s, background .15s;
+  box-shadow: var(--shadow);
+  z-index: 9998;
+  text-decoration: none !important;
+  border-bottom: none !important;
+}
+#ucum-top-btn.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+#ucum-top-btn:hover {
+  background: var(--accent-mid) !important;
+  border-bottom: none !important;
+}
+#ucum-top-btn svg { pointer-events: none; }
+
+/* ── Base reset ─────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  font-size: 17px;
+}
+
+/* ── Body & layout ──────────────────────────────────────────────── */
+body {
+  font-family: var(--font-serif) !important;
+  font-size: 1rem !important;
+  line-height: 1.78 !important;
+  color: var(--text) !important;
+  background: var(--bg) !important;
+  background-position: initial !important;
+  background-attachment: initial !important;
+  background-repeat: initial !important;
+  max-width: 880px;
+  margin: 0 auto !important;
+  padding: 0 2rem 5rem !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Page-load fade-in ──────────────────────────────────────────── */
+@keyframes ucum-fade-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+body { animation: ucum-fade-in .35s ease both; }
+
+/* ── Title / cover ──────────────────────────────────────────────── */
+body > h1:first-of-type {
+  font-family: var(--font-sans) !important;
+  font-size: 2.4rem !important;
+  font-weight: 800 !important;
+  color: var(--heading) !important;
+  background: none !important;
+  text-transform: none !important;
+  letter-spacing: -.03em;
+  line-height: 1.18 !important;
+  margin: 3.5rem 0 1.5rem !important;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid var(--border);
+}
+
+/* ── Headings ───────────────────────────────────────────────────── */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-sans) !important;
+  color: var(--heading) !important;
+  background: none !important;
+  text-transform: none !important;
+  font-weight: 700 !important;
+}
+h2 {
+  font-size: 1.45rem !important;
+  letter-spacing: -.015em;
+  margin-top: 2.5rem !important;
+  margin-bottom: .5rem !important;
+}
+h3 {
+  font-size: 1.15rem !important;
+  color: var(--accent) !important;
+  margin-top: 2rem !important;
+  margin-bottom: .4rem !important;
+}
+h4 { font-size: 1rem !important; font-weight: 600 !important; }
+
+/* ── Section header tables (table.header) ───────────────────────── */
+table.header {
+  width: 100% !important;
+  margin: 3rem 0 .75rem !important;
+  padding-top: 2rem !important;
+  border-top: 1px solid var(--border) !important;
+  border-bottom: none !important;
+  border-left: none !important;
+  border-right: none !important;
+  background: none !important;
+  box-shadow: none !important;
+}
+table.header tr,
+table.header tbody { background: none !important; }
+table.header td {
+  background: none !important;
+  border: none !important;
+  padding: 0 !important;
+  vertical-align: baseline !important;
+  font-family: var(--font-sans) !important;
+}
+
+/* Section number badge */
+table.header td:first-child {
+  padding-right: .75rem !important;
+  width: auto !important;
+  white-space: nowrap;
+}
+table.header td:first-child h2,
+table.header td:first-child h3 {
+  font-family: var(--font-mono) !important;
+  font-size: .7rem !important;
+  font-weight: 600 !important;
+  color: var(--section-num) !important;
+  background: rgba(99,102,241,.1) !important;
+  text-transform: uppercase !important;
+  letter-spacing: .06em;
+  display: inline-block !important;
+  padding: .2em .5em !important;
+  border-radius: var(--radius) !important;
+  margin: 0 !important;
+  line-height: 1.5 !important;
+}
+
+/* Section title */
+table.header td:last-child h2 {
+  font-family: var(--font-sans) !important;
+  font-size: 1.7rem !important;
+  font-weight: 800 !important;
+  color: var(--heading) !important;
+  background: none !important;
+  text-transform: none !important;
+  letter-spacing: -.025em;
+  display: block !important;
+  margin: .35rem 0 0 !important;
+  padding: 0 !important;
+  line-height: 1.2 !important;
+}
+table.header td:last-child h3 {
+  font-family: var(--font-sans) !important;
+  font-size: 1.2rem !important;
+  font-weight: 700 !important;
+  color: var(--accent) !important;
+  background: none !important;
+  text-transform: none !important;
+  letter-spacing: -.01em;
+  display: block !important;
+  margin: .3rem 0 0 !important;
+  padding: 0 !important;
+  line-height: 1.3 !important;
+}
+
+/* ── Author / metadata block ────────────────────────────────────── */
+body > table:first-of-type {
+  font-family: var(--font-sans) !important;
+  font-size: .9rem !important;
+  margin: 0 0 1rem !important;
+  color: var(--text-secondary) !important;
+}
+body > table:first-of-type td {
+  font-family: var(--font-sans) !important;
+  font-size: .9rem !important;
+  color: var(--text-secondary) !important;
+  border: none !important;
+  padding: .1rem 0 !important;
+}
+
+body > p:first-of-type,
+body > p + p {
+  font-family: var(--font-sans) !important;
+  font-size: .85rem !important;
+  color: var(--text-muted) !important;
+  margin: 0 0 .25rem !important;
+  margin-left: 0 !important;
+}
+
+/* ── Table of Contents ──────────────────────────────────────────── */
+h2 > a[name="contents"] {
+  color: var(--text-muted) !important;
+  font-size: .75rem !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: .1em;
+  border-bottom: none !important;
+}
+
+/* ── Paragraphs ─────────────────────────────────────────────────── */
+p {
+  font-family: var(--font-serif) !important;
+  font-size: 1rem !important;
+  line-height: 1.78 !important;
+  color: var(--text) !important;
+  margin: 0 0 1.1rem !important;
+  margin-left: 0 !important;
+}
+
+p.comment {
+  font-family: var(--font-sans) !important;
+  font-size: .875rem !important;
+  line-height: 1.65 !important;
+  color: var(--text-secondary) !important;
+  background: var(--bg-comment) !important;
+  border: none !important;
+  border-left: 3px solid var(--accent-mid) !important;
+  padding: .65rem 1rem !important;
+  border-radius: 0 var(--radius) var(--radius) 0;
+  margin: 1.1rem 0 !important;
+}
+
+p.copyright {
+  font-family: var(--font-sans) !important;
+  font-size: .78rem !important;
+  color: var(--text-muted) !important;
+  margin-left: 0 !important;
+}
+
+p.comment code, p code {
+  font-size: .82em !important;
+}
+
+/* ── Links ──────────────────────────────────────────────────────── */
+a, a:link {
+  color: var(--accent) !important;
+  background: transparent !important;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: color .15s, border-color .15s;
+}
+a:hover {
+  color: var(--accent-mid) !important;
+  background: transparent !important;
+  border-bottom-color: var(--accent-mid) !important;
+}
+a:visited {
+  color: #7c3aed !important;
+  background: transparent !important;
+}
+a:active { color: #dc2626 !important; background: transparent !important; }
+
+/* ── Inline code ────────────────────────────────────────────────── */
+code {
+  font-family: var(--font-mono) !important;
+  font-size: .84em;
+  color: var(--code-text) !important;
+  background: #fff1f2 !important;
+  padding: .1em .35em;
+  border-radius: 3px;
+  border: 1px solid var(--code-border);
+  white-space: nowrap;
+}
+
+/* ── Pre / code blocks ──────────────────────────────────────────── */
+pre {
+  font-family: var(--font-mono) !important;
+  font-size: .84rem !important;
+  line-height: 1.6 !important;
+  background: #1e2030 !important;
+  color: #cdd6f4 !important;
+  padding: 1.25rem 1.5rem !important;
+  border-radius: var(--radius-lg) !important;
+  overflow-x: auto;
+  margin: 1.5rem 0 !important;
+  box-shadow: var(--shadow) !important;
+}
+pre code {
+  font-size: inherit !important;
+  background: none !important;
+  border: none !important;
+  color: inherit !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  white-space: pre;
+}
+
+/* ── Data tables (table.standard) ──────────────────────────────── */
+table.standard {
+  width: 100% !important;
+  margin: 1.5rem 0 !important;
+  border-collapse: collapse !important;
+  border-style: none !important;
+  border-top: 2px solid var(--table-hd) !important;
+  border-bottom: 2px solid var(--table-hd) !important;
+  font-family: var(--font-sans) !important;
+  font-size: .84rem !important;
+  background: none !important;
+  box-shadow: none;
+}
+table.standard th {
+  font-family: var(--font-sans) !important;
+  font-size: .72rem !important;
+  font-weight: 600 !important;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  background: var(--table-hd) !important;
+  color: #e2e8f0 !important;
+  padding: .55rem .9rem !important;
+  text-align: left !important;
+  border-style: none !important;
+}
+table.standard td {
+  font-family: var(--font-sans) !important;
+  font-size: .84rem !important;
+  color: var(--text) !important;
+  padding: .4rem .9rem !important;
+  border: none !important;
+  border-bottom: 1px solid var(--border) !important;
+  vertical-align: top;
+}
+table.standard tr:nth-child(even) td {
+  background: var(--table-stripe) !important;
+}
+table.standard tr:hover td {
+  background: var(--table-hover) !important;
+}
+table.standard code {
+  font-size: .82em !important;
+}
+
+/* ── Table captions ─────────────────────────────────────────────── */
+caption {
+  font-family: var(--font-sans) !important;
+  font-size: .78rem !important;
+  font-weight: 600 !important;
+  color: var(--text-muted) !important;
+  text-align: left !important;
+  padding: .4rem 0 .6rem !important;
+  caption-side: bottom;
+  letter-spacing: .01em;
+}
+
+/* ── Horizontal rules ───────────────────────────────────────────── */
+hr {
+  border: none !important;
+  border-top: 1px solid var(--border) !important;
+  margin: 2.5rem 0 !important;
+}
+
+/* ── Blockquotes ────────────────────────────────────────────────── */
+blockquote {
+  margin: 1.25rem 0 !important;
+  padding: .5rem 1rem .5rem 1.25rem !important;
+  border-left: 3px solid var(--border-mid) !important;
+  color: var(--text-secondary) !important;
+  font-style: italic;
+}
+
+/* ── Lists ──────────────────────────────────────────────────────── */
+ul, ol {
+  font-family: var(--font-serif) !important;
+  margin: 0 0 1rem 1.5rem !important;
+  padding-left: 0 !important;
+  line-height: 1.78 !important;
+}
+li { margin-bottom: .3rem; }
+
+/* ── Example / dtd / schema cells ──────────────────────────────── */
+td.example {
+  background: var(--bg-example) !important;
+  border-left: 3px solid #fbbf24 !important;
+  font-family: var(--font-mono) !important;
+  font-size: .82rem !important;
+  padding: .4rem .8rem !important;
+}
+td.dtd  { background: #e0f2fe !important; }
+td.dtdl { background: var(--bg-subtle) !important; }
+td.schema, td.xslt { background: #f0fdf4 !important; }
+td.requirement { background: #fef3c7 !important; }
+
+/* ── xml-verbatim display ───────────────────────────────────────── */
+.xml-verbatim-default {
+  background: var(--bg-subtle) !important;
+  border-radius: var(--radius);
+  padding: .1em;
+}
+
+/* ── Descriptive divs ───────────────────────────────────────────── */
+div.descriptive {
+  padding-left: 1.5rem !important;
+  border-left: 2px solid var(--border) !important;
+  margin: 1rem 0 !important;
+}
+
+/* ── Selection ──────────────────────────────────────────────────── */
+::selection {
+  background: var(--accent-light);
+  color: var(--accent);
+}
+
+/* ── Responsive ─────────────────────────────────────────────────── */
+@media (max-width: 680px) {
+  html { font-size: 15px; }
+  body { padding: 0 1rem 4rem !important; }
+  body > h1:first-of-type { font-size: 1.8rem !important; margin-top: 2.5rem !important; }
+  table.header td:last-child h2 { font-size: 1.3rem !important; }
+  table.header td:last-child h3 { font-size: 1.05rem !important; }
+  table.standard { font-size: .78rem !important; overflow-x: auto; display: block; }
+  #ucum-top-btn { bottom: 1rem; right: 1rem; }
+}
+
+/* ── Print ──────────────────────────────────────────────────────── */
+@media print {
+  body {
+    background: #fff !important;
+    max-width: none;
+    padding: 0 !important;
+    animation: none !important;
+  }
+  #ucum-progress, #ucum-top-btn { display: none !important; }
+  a { color: inherit !important; border-bottom: none !important; }
+  p.comment { border-left: 2px solid #999 !important; background: #f9f9f9 !important; }
+}
